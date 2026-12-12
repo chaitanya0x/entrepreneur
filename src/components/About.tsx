@@ -22,17 +22,30 @@ export function About() {
           className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12"
         >
           <div className="lg:col-span-7">
-            <p className="text-xs font-semibold tracking-wider text-blue-600 dark:text-blue-400">
-              About Eluru Entrepreneur Club
-            </p>
-            <h2 className="mt-3 font-display text-balance text-3xl font-bold tracking-tight text-neutral-950 dark:text-white sm:text-4xl">
+            <div className="mb-5 flex items-center gap-3.5">
+              <div className="h-14 w-14 overflow-hidden rounded-full border border-neutral-200 bg-white dark:border-neutral-700 shrink-0">
+                <img
+                  src="/assets/aistudio/entreprenuer_586f0da3.jpeg"
+                  alt="Eluru Entrepreneur Community official emblem"
+                  className="h-full w-full scale-[1.32] object-cover"
+                />
+              </div>
+              <div>
+                <p className="text-xs font-semibold tracking-wider text-blue-600 dark:text-blue-400">
+                  About Eluru Entrepreneur Club
+                </p>
+                <p className="mt-0.5 text-xs font-medium text-neutral-500 dark:text-neutral-400">
+                  Dreams Meet Opportunities · Proudly Growing Eluru
+                </p>
+              </div>
+            </div>
+            <h2 className="font-display text-balance text-3xl font-bold tracking-tight text-neutral-950 dark:text-white sm:text-4xl">
               More Than a Community. A Movement.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-600 dark:text-neutral-300 sm:text-lg">
-              Eluru Entrepreneur Club is a community initiative designed to bring together
-              ambitious individuals, entrepreneurs, innovators, and aspiring founders from across
-              Eluru. Our mission is to create an environment where ideas meet opportunities,
-              people connect, and businesses grow.
+              Eluru Entrepreneur Club is a community initiative uniting entrepreneurs and aspiring
+              student founders from across Eluru. Our mission is simple: inspiring ideas,
+              building businesses, and creating an environment where dreams meet opportunities.
             </p>
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 sm:text-base">
               Whether you are sketching your very first startup concept in college, freelancing

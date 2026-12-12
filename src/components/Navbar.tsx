@@ -40,7 +40,7 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-200/80 bg-white/85 backdrop-blur-md transition-colors duration-200 dark:border-neutral-800/80 dark:bg-[#09090B]/85">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
-        {/* Zone 1: Single-line Brand Wordmark */}
+        {/* Zone 1: Single-line Brand Wordmark + Official Logo */}
         <a
           href="/"
           onClick={(e) => {
@@ -48,9 +48,16 @@ export function Navbar({
             setMobileOpen(false);
             onNavigate('/', currentPath === '/' ? 'home' : undefined);
           }}
-          className="font-display text-base font-bold tracking-tight text-neutral-950 transition-opacity hover:opacity-80 dark:text-white whitespace-nowrap shrink-0 sm:text-lg"
+          className="inline-flex items-center gap-3 font-display text-base font-bold tracking-tight text-neutral-950 transition-opacity hover:opacity-85 dark:text-white whitespace-nowrap shrink-0 sm:text-lg"
         >
-          Eluru Entrepreneur Club
+          <span className="h-9 w-9 overflow-hidden rounded-full border border-neutral-200 bg-white dark:border-neutral-700 shrink-0">
+            <img
+              src="/assets/aistudio/entreprenuer_586f0da3.jpeg"
+              alt="Eluru Entrepreneur Club Logo"
+              className="h-full w-full scale-[1.32] object-cover"
+            />
+          </span>
+          <span>Eluru Entrepreneur Club</span>
         </a>
 
         {/* Zone 2: Primary Navigation Links */}

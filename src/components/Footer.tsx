@@ -12,11 +12,26 @@ export function Footer({ onNavigate }: FooterProps) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 border-b border-neutral-200 pb-12 dark:border-neutral-800/80 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="font-display text-lg font-bold tracking-tight text-neutral-950 dark:text-white">
-              Eluru Entrepreneur Club
-            </p>
-            <p className="mt-3 max-w-sm text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
-              Connecting Ideas. Empowering Entrepreneurs. Building Eluru.
+            <div className="flex items-center gap-3.5">
+              <div className="h-12 w-12 overflow-hidden rounded-full border border-neutral-200 bg-white dark:border-neutral-700 shrink-0">
+                <img
+                  src="/assets/aistudio/entreprenuer_586f0da3.jpeg"
+                  alt="Eluru Entrepreneur Club Logo"
+                  className="h-full w-full scale-[1.32] object-cover"
+                />
+              </div>
+              <div>
+                <p className="font-display text-lg font-bold tracking-tight text-neutral-950 dark:text-white">
+                  Eluru Entrepreneur Club
+                </p>
+                <p className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
+                  Proudly Growing Eluru
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+              Dreams Meet Opportunities · Uniting Entrepreneurs &amp; Aspiring Student Founders ·
+              Inspiring Ideas, Building Businesses.
             </p>
           </div>
 

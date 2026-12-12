@@ -57,14 +57,19 @@ export function Hero({ onShareIdeaClick }: HeroProps) {
             className="flex flex-col justify-center lg:col-span-6"
           >
             <p className="mb-5 text-xs font-semibold tracking-wider text-blue-600 dark:text-blue-400">
-              Building the Entrepreneurial Spirit of Eluru
+              Dreams Meet Opportunities · Proudly Growing Eluru
             </p>
 
             <h1 className="font-display text-balance text-4xl font-extrabold leading-[1.08] tracking-tight text-neutral-950 dark:text-white sm:text-5xl lg:text-[3.4rem]">
               Eluru&apos;s Next Big Idea Starts Here.
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-neutral-600 dark:text-neutral-300 sm:text-lg">
+            <p className="mt-4 font-display text-base font-semibold text-neutral-800 dark:text-neutral-200 sm:text-lg">
+              Uniting Entrepreneurs &amp; Aspiring Student Founders · Inspiring Ideas, Building
+              Businesses
+            </p>
+
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-neutral-600 dark:text-neutral-300 sm:text-lg">
               Connecting dreamers, innovators, entrepreneurs, and future business leaders across
               Eluru. Share your ideas, discover opportunities, and become part of a growing
               entrepreneurial community.
