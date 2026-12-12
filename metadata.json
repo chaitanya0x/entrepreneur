@@ -1,0 +1,8 @@
+{
+  "name": "Eluru Entrepreneur Club (EEC)",
+  "description": "Connecting dreamers, innovators, entrepreneurs, and future business leaders across Eluru, Andhra Pradesh. Share business ideas, discover opportunities, and join the community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
